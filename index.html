@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Daniel de Souza</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Cabeçalho com o menu de navegação  -->
+    <header class="cabecalho">
+        <div class="container navegacao">
+            <a href="#" class="nome-site">Daniel Souza</a>
+            <ul class="lista-menu">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção "Sobre mim" -->
+         <section class="imagem-perfil-container">
+             <img src="imagem1.jpg" alt="foto prog" class="imagem1">
+        </section>
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <p>Olá! Meu nome é Daniel e sou um entusiasta de tecnologia e desenvolvimento web. Gosto de resolver problemas e de transformar ideias em projetos funcionais. Nas horas vagas, meus hobbies incluem ler, dirigir e práticar programar, que me ajudam a relaxar e a manter a mente criativa.</p>
+            </div>
+        </section>
+
+        <!-- Seção "Formação Educacional" -->
+        <section id="formacao" class="secao">
+            <div class="container">
+                <h2>Formação e Idiomas</h2>
+                <p>Minha jornada acadêmica e linguística:</p>
+                
+                <h3>Formação Educacional</h3>
+                <p>
+                    <strong>Analise e desenvolvimento de sistemas </strong> | UNINTER <br>
+                    2025 - 2027
+                </p>
+                
+                <h3>Idiomas</h3>
+                <p>
+                    <strong>Inglês:</strong> Básico <br>
+                </p>
+            </div>
+        </section>
+        <!-- Seção de imagem do portfólio -->
+        <section class="imagem-portfolio-container">
+            <img src="imagem2.jpg" alt="Imagem que representa o portfólio" class="imagem-portfolio">
+        </section>
+
+        <!-- Seção "Portfólio" -->
+        <section id="portfolio" class="secao">
+            <div class="container">
+                <h2>Portfólio</h2>
+                <p>Abaixo está anexado um projeto que fiz, nele está presente uma parte de meu aprendizado em HTML, CSS e JavaScript.</p>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <h3>Um pouco mais sobre mim e interesses</h3>
+                        <p>Nesse projeto está um pouco mais sobre meus gostos e uma prática de utilização de HTML, CSS e da linguagem de programação JavaScript .</p>
+                        <a href="https://danielsouza0104.github.io/daniel.pasta/" target="_blank">Ver projeto</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção "Contato" -->
+        <section id="contato" class="secao">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Caso queira entrar em contato comigo, basta preencher os dados abaixo e responderei o mais breve possível.</p>
+                <form class="formulario">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Seu melhor email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem..." required></textarea>
+                    </div>
+                    <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    
+
+</body>
+</html>
